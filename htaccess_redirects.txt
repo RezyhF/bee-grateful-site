@@ -1,0 +1,7 @@
+# ---- Bee Grateful QR redirects (paste above the cPanel PHP block, below the https block) ----
+RewriteEngine On
+RewriteRule ^charityone/?$ https://www.facebook.com/brendasangelsza/ [NC,R=302,L]
+RewriteRule ^charitytwo/?$ https://www.eldersvoicekzn.com/ [NC,R=302,L]
+RewriteRule ^charitythree/?$ https://www.facebook.com/thebbbteam/ [NC,R=302,L]
+# Rotating charity: change this link whenever you swap
+RewriteRule ^charityfour/?$ https://gratefulbee.co.za/#give-back [NC,R=302,L]
