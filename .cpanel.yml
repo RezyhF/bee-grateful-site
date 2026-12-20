@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/connec69/public_html/gratefulbee.co.za/
+    - /bin/cp -R index.html assets images $DEPLOYPATH
