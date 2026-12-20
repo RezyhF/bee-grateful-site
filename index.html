@@ -248,6 +248,9 @@
   .tag.new{background:var(--ember)}
   .chips{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center;margin-top:.9rem}
   .chip{background:var(--ink);color:var(--kraft-light);font-size:.82rem;font-weight:600;letter-spacing:.06em;padding:.3rem .8rem;border-radius:999px}
+  .product .photo{display:block;max-width:none;width:calc(100% + 3rem);margin:-2rem -1.5rem 1.3rem;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:calc(var(--radius) - 2px) calc(var(--radius) - 2px) 0 0}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2.6rem}
+  .gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);border:2px solid var(--honey);display:block}
   .give{background:linear-gradient(170deg,#4a2a12 0%,#2a1a10 55%,#3a2410 100%)}
   .step:nth-child(1){background:rgba(241,185,58,.10)}
   .step:nth-child(2){background:rgba(196,86,26,.16)}
@@ -385,37 +388,23 @@
     <div class="wrap center">
       <div class="eyebrow center">The honey</div>
       <h2 class="reveal">Simple, golden, good.</h2>
-      <p class="lead reveal" style="margin-top:1rem">Pure and raw honey, a new lemon honey, four flavours of honey brittle, and gift boxes for the people you'd like to thank.</p>
+      <p class="lead reveal" style="margin-top:1rem">Pure, raw and lemon organic honey, four flavours of honey brittle, and gift boxes for the people you'd like to thank.</p>
 
       <div class="products-grid">
         <article class="product p-liquid reveal">
-          <svg class="jar" viewBox="0 0 90 120" aria-hidden="true">
-            <rect x="18" y="4" width="54" height="16" rx="4" fill="#2a1a10"/>
-            <path d="M14 24 H76 V100 Q76 114 62 114 H28 Q14 114 14 100Z" fill="#d9951f" stroke="#2a1a10" stroke-width="3"/>
-            <rect x="24" y="48" width="42" height="40" rx="8" fill="#f0d9b0" stroke="#2a1a10" stroke-width="2"/>
-            <path d="M45 76 c-8-6-8-14 0-12 8-2 8 6 0 12z" fill="#c8901e"/>
-            <path d="M22 30 V60" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
-          </svg>
+          <img class="photo" src="images/pure-honey.jpg" alt="Bee Grateful Pure Honey in a 500g squeeze bottle" style="object-position:50% 62%" loading="lazy" width="900" height="675">
           <h3>Pure Honey</h3>
           <div class="size">500g</div>
           <p>100% natural, smooth and golden. Lovely on toast, in tea, or straight off the spoon.</p>
         </article>
-
         <article class="product p-raw reveal">
-          <svg class="jar" viewBox="0 0 90 120" aria-hidden="true">
-            <rect x="18" y="4" width="54" height="16" rx="4" fill="#2a1a10"/>
-            <path d="M14 24 H76 V100 Q76 114 62 114 H28 Q14 114 14 100Z" fill="#c8801a" stroke="#2a1a10" stroke-width="3"/>
-            <rect x="24" y="48" width="42" height="40" rx="8" fill="#f0d9b0" stroke="#2a1a10" stroke-width="2"/>
-            <path d="M45 76 c-8-6-8-14 0-12 8-2 8 6 0 12z" fill="#c8901e"/>
-            <path d="M22 30 V60" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
-          </svg>
+          <img class="photo" src="images/raw-honey.jpg" alt="Bee Grateful Raw Honey in a 500g jar" style="object-position:50% 78%" loading="lazy" width="900" height="675">
           <h3>Raw Honey</h3>
           <div class="size">500g</div>
           <p>Honey the way the hive made it: unprocessed, full of character, and simply delicious.</p>
         </article>
-
         <article class="product p-lemon reveal">
-          <span class="tag new">Coming soon</span>
+          <span class="tag new">New</span>
           <svg class="jar" viewBox="0 0 90 120" aria-hidden="true">
             <rect x="18" y="4" width="54" height="16" rx="4" fill="#2a1a10"/>
             <path d="M14 24 H76 V100 Q76 114 62 114 H28 Q14 114 14 100Z" fill="#e8c92e" stroke="#2a1a10" stroke-width="3"/>
@@ -423,36 +412,52 @@
             <path d="M45 76 c-8-6-8-14 0-12 8-2 8 6 0 12z" fill="#c8901e"/>
             <path d="M22 30 V60" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
           </svg>
-          <h3>Lemon Honey</h3>
-          <div class="size">New to the range</div>
-          <p>Honey with a lemon lift. Stir it into a hot cup of tea or spoon it over yoghurt.</p>
+          <h3>Lemon Organic Honey</h3>
+          <div class="size">500g</div>
+          <p>Organic honey with a lemon lift. Stir it into a hot cup of tea or spoon it over yoghurt.</p>
         </article>
-
         <article class="product p-brittle reveal">
-          <svg class="jar" viewBox="0 0 100 100" aria-hidden="true">
-            <path d="M8 62 L22 28 L62 18 L92 40 L84 78 L40 90 Z" fill="#c8801a" stroke="#2a1a10" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M28 40 L58 32 M36 58 L72 50 M30 74 L62 66" stroke="#f0d9b0" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="46" cy="46" r="3.500" fill="#2a1a10"/><circle cx="66" cy="62" r="3.500" fill="#2a1a10"/><circle cx="36" cy="66" r="3" fill="#2a1a10"/><circle cx="72" cy="42" r="3" fill="#2a1a10"/>
-          </svg>
-          <h3>Honey Brittle</h3>
-          <div class="size">Four flavours</div>
-          <p>Crunchy, golden, and made with honey. Pick your favourite nut or seed.</p>
-          <div class="chips"><span class="chip">Peanut</span><span class="chip">Cashew</span><span class="chip">Macadamia</span><span class="chip">Seed</span></div>
+          <img class="photo" src="images/peanut-brittle.jpg" alt="Bee Grateful peanut brittle jar with peanuts and a honey dipper" style="object-position:60% 50%" loading="lazy" width="900" height="675">
+          <h3>Peanut Brittle</h3>
+          <div class="size">Honey brittle</div>
+          <p>Crunchy, golden and made with honey, packed with peanuts.</p>
         </article>
-
+        <article class="product p-brittle reveal">
+          <img class="photo" src="images/cashew-brittle.jpg" alt="Bee Grateful cashew brittle jar beside cashew nuts" style="object-position:50% 50%" loading="lazy" width="900" height="675">
+          <h3>Cashew Brittle</h3>
+          <div class="size">Honey brittle</div>
+          <p>Crunchy, golden and made with honey, with whole cashews.</p>
+        </article>
+        <article class="product p-brittle reveal">
+          <img class="photo" src="images/macadamia-brittle.jpg" alt="Bee Grateful macadamia brittle jar with macadamia nuts and honey" style="object-position:50% 50%" loading="lazy" width="900" height="675">
+          <h3>Macadamia Brittle</h3>
+          <div class="size">Honey brittle</div>
+          <p>Crunchy, golden and made with honey, with buttery macadamias.</p>
+        </article>
+        <article class="product p-brittle reveal">
+          <img class="photo" src="images/seed-brittle.jpg" alt="Bee Grateful seed brittle jar with pumpkin, sunflower and sesame seeds" style="object-position:50% 40%" loading="lazy" width="900" height="675">
+          <h3>Seed Brittle</h3>
+          <div class="size">Honey brittle</div>
+          <p>Crunchy, golden and made with honey, with a mix of seeds.</p>
+        </article>
         <article class="product p-gift reveal">
           <span class="tag">Gift &amp; give</span>
-          <svg class="jar" viewBox="0 0 100 100" aria-hidden="true">
-            <rect x="10" y="38" width="80" height="54" rx="6" fill="#d9b273" stroke="#2a1a10" stroke-width="3"/>
-            <rect x="6" y="26" width="88" height="18" rx="5" fill="#f0d9b0" stroke="#2a1a10" stroke-width="3"/>
-            <path d="M50 26 V92" stroke="#5e6d3f" stroke-width="8"/>
-            <path d="M50 26 C36 6 20 12 30 22 C36 28 46 26 50 26 C54 26 64 28 70 22 C80 12 64 6 50 26Z" fill="none" stroke="#5e6d3f" stroke-width="4" stroke-linejoin="round"/>
-          </svg>
+          <img class="photo" src="images/gift-wrapped.jpg" alt="A Bee Grateful brittle jar gift wrapped with a green ribbon" style="object-position:50% 70%" loading="lazy" width="900" height="675">
           <h3>Gift Boxes</h3>
           <div class="size">A gift that gives twice</div>
           <p>Beautiful honey gift boxes. Each one you buy supports a cause, so your gift does some good too.</p>
         </article>
       </div>
+
+      <div class="gallery reveal" aria-label="Photos of Bee Grateful products">
+        <img src="images/pure-and-raw.jpg" alt="Bee Grateful Pure Honey and Raw Honey side by side" loading="lazy">
+        <img src="images/christmas-trio.jpg" alt="Bee Grateful honey and brittle gift wrapped for Christmas" loading="lazy">
+        <img src="images/pure-honey-toast.jpg" alt="Pure Honey poured over buttered toast" loading="lazy">
+        <img src="images/christmas-trio-2.jpg" alt="Christmas gifts of honey and brittle with a green ribbon" loading="lazy">
+        <img src="images/peanut-brittle-tall.jpg" alt="Peanut brittle with peanuts and a honey dipper" loading="lazy">
+        <img src="images/brittle-jar.jpg" alt="A jar of Bee Grateful brittle" loading="lazy">
+      </div>
+
       <p class="note reveal">Want a jar, some brittle, or a gift box? Just give us a call.</p>
     </div>
   </section>
