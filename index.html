@@ -3,543 +3,331 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bee Grateful | Pure, natural honey that gives back</title>
-<meta name="description" content="Bee Grateful: a little sweetness, a lot of gratitude. Pure and raw South African honey, lemon honey, and honey brittle. Every jar and gift box supports a cause. Call 082 455 4433 to order.">
+<title>Bee Grateful | Small-batch honey and honey brittle that gives back</title>
+<meta name="description" content="Bee Grateful: a little sweetness, a lot of gratitude. Pure, raw and lemon organic South African honey, four flavours of honey brittle, and gift boxes. Every jar supports a cause. Call 082 455 4433 to order.">
 <meta property="og:title" content="Bee Grateful | A little sweetness, a lot of gratitude">
-<meta property="og:description" content="Pure, natural South African honey. Every jar gives back.">
+<meta property="og:description" content="Small-batch South African honey and honey brittle. Every jar gives back.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gratefulbee.co.za">
-<meta name="theme-color" content="#e6c48f">
+<meta property="og:image" content="https://gratefulbee.co.za/images/pure-and-raw.jpg">
+<meta name="theme-color" content="#e0bb8c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,6 92,28 92,72 50,94 8,72 8,28' fill='%23c8901e'/%3E%3Cpath d='M50 72 C20 50 30 28 50 40 C70 28 80 50 50 72Z' fill='%232a1a10'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --kraft:#e6c48f;
-    --kraft-light:#f0d9b0;
-    --kraft-deep:#d9b273;
+    --kraft:#e0bb8c;      /* matches the label paper exactly, so the artwork blends in */
+    --kraft-deep:#d3a96f;
+    --paper:#f3e3c0;
     --ink:#2a1a10;
     --honey:#c8901e;
-    --honey-dark:#a4700f;
+    --honey-dark:#8a5a0a;
     --leaf:#5e6d3f;
-    --radius:22px;
+    --lemon:#f2d85c;
+    --night:#2b180c;
+    --serif:'Lora',Georgia,serif;
+    --sans:'Mulish',system-ui,sans-serif;
+    --gutter:clamp(1.1rem,4vw,3rem);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
   body{
-    font-family:'Jost',system-ui,sans-serif;
-    color:var(--ink);
-    background:var(--kraft);
-    background-image:
-      radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px),
-      radial-gradient(rgba(120,80,30,.08) 1px, transparent 1px);
-    background-size:22px 22px, 37px 37px;
-    background-position:0 0, 11px 11px;
-    line-height:1.65;
-    font-size:1.05rem;
-    -webkit-font-smoothing:antialiased;
+    font-family:var(--sans);font-size:1.05rem;line-height:1.65;color:var(--ink);
+    background-color:var(--kraft);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
   }
-  img,svg{max-width:100%;display:block}
+  img{display:block;max-width:100%;height:auto}
   a{color:inherit}
-  .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-  h1,h2,h3{font-family:'Lora',serif;line-height:1.2}
-  .eyebrow{
-    font-family:'Jost',sans-serif;
-    font-weight:500;
-    letter-spacing:.28em;
-    text-transform:uppercase;
-    font-size:.78rem;
-    color:var(--honey-dark);
-    display:flex;align-items:center;gap:.9rem;
-    margin-bottom:.9rem;
-  }
-  .eyebrow::before,.eyebrow.center::after{content:"";height:2px;width:38px;background:var(--honey)}
-  .eyebrow.center{justify-content:center}
-  .rule{height:2px;width:90px;background:var(--honey);margin:1.4rem auto}
-
-  /* NAV */
-  header.nav{
-    position:sticky;top:0;z-index:20;
-    background:rgba(230,196,143,.92);
-    backdrop-filter:blur(8px);
-    border-bottom:2px solid rgba(200,144,30,.55);
-  }
-  .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
-  .brand{font-family:'Kaushan Script',cursive;font-size:1.7rem;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.4rem}
-  .brand svg{width:22px;height:22px;color:var(--honey)}
-  .nav ul{list-style:none;display:none;gap:1.6rem;font-weight:500}
-  .nav ul a{text-decoration:none;font-size:.95rem;padding-bottom:2px;border-bottom:2px solid transparent}
-  .nav ul a:hover{border-color:var(--honey)}
-  .btn{
-    display:inline-flex;align-items:center;gap:.6rem;
-    background:var(--ink);color:var(--kraft-light);
-    text-decoration:none;font-weight:600;
-    padding:.8rem 1.5rem;border-radius:999px;
-    transition:transform .15s ease, background .2s;
-    border:2px solid var(--ink);
-  }
-  .btn:hover{transform:translateY(-2px);background:#3d2717}
-  .btn svg{width:18px;height:18px}
-  .btn.ghost{background:transparent;color:var(--ink)}
-  .btn.ghost:hover{background:rgba(42,26,16,.08)}
-  .btn.sm{padding:.55rem 1.1rem;font-size:.92rem}
-  @media(min-width:760px){.nav ul{display:flex}}
-
-  /* HERO */
-  .hero{
-    position:relative;overflow:hidden;
-    padding:clamp(3rem,8vw,6rem) 0 clamp(4rem,9vw,7rem);
-    text-align:center;
-  }
-  .hero .card{
-    position:relative;
-    max-width:760px;margin-inline:auto;
-    padding:clamp(2.2rem,6vw,3.8rem) clamp(1.2rem,5vw,3rem);
-    border:2px solid var(--honey);
-    border-radius:340px / 220px;
-    border-radius:var(--radius);
-  }
-  .hero .card::before{
-    content:"";position:absolute;inset:8px;
-    border:1px solid rgba(200,144,30,.6);
-    border-radius:calc(var(--radius) - 6px);pointer-events:none;
-  }
-  .bee{width:120px;margin:0 auto .4rem;color:var(--ink);animation:hover 4s ease-in-out infinite}
-  @keyframes hover{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
-  .wordmark{
-    font-family:'Kaushan Script',cursive;
-    font-size:clamp(3.4rem,13vw,6.6rem);
-    line-height:1;
-    display:inline-flex;align-items:flex-end;gap:.15em;
-  }
-  .wordmark svg{width:.45em;height:.45em;color:var(--honey);margin-bottom:.25em}
-  .tagline{font-size:clamp(1.1rem,2.6vw,1.4rem);margin-top:1rem;letter-spacing:.03em}
-  .kind{
-    font-family:'Lora',serif;font-weight:700;letter-spacing:.16em;
-    font-size:1.25rem;margin-top:.4rem;
-  }
-  .kind small{display:block;font-family:'Jost';font-weight:500;letter-spacing:.3em;font-size:.72rem;margin-top:.2rem;color:var(--honey-dark)}
-  .hero-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
-
-  .hexes{position:absolute;pointer-events:none;color:var(--honey)}
-  .hexes.r{right:-70px;bottom:-30px;width:300px;opacity:.9}
-  .hexes.l{left:-90px;top:60px;width:220px;opacity:.35;transform:rotate(15deg)}
-  @media(max-width:700px){.hexes.r{width:200px;right:-70px}.hexes.l{display:none}}
-
-  /* SECTIONS */
-  section{padding:clamp(3.5rem,8vw,6rem) 0}
-  .center{text-align:center}
-  .lead{max-width:640px;margin-inline:auto;font-size:1.15rem}
-  h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}
-
-  .about{background:var(--kraft-light)}
-  .about-grid{display:grid;gap:2.5rem;align-items:center}
-  @media(min-width:800px){.about-grid{grid-template-columns:1.2fr 1fr}}
-  .about p+p{margin-top:1rem}
-  .pillars{display:grid;gap:1rem}
-  .pillar{
-    display:flex;gap:1rem;align-items:flex-start;
-    background:var(--kraft);border:1.5px solid rgba(200,144,30,.6);
-    padding:1.1rem 1.3rem;border-radius:var(--radius);
-  }
-  .pillar svg{width:34px;height:34px;flex:none;color:var(--honey-dark)}
-  .pillar h3{font-size:1.1rem;margin-bottom:.15rem}
-  .pillar p{font-size:.95rem;margin:0!important}
-
-  /* PRODUCTS */
-  .products-grid{display:grid;gap:1.5rem;margin-top:2.6rem}
-  @media(min-width:760px){.products-grid{grid-template-columns:repeat(3,1fr)}}
-  .product{
-    background:var(--kraft-light);
-    border:2px solid var(--honey);
-    border-radius:var(--radius);
-    padding:2rem 1.5rem;text-align:center;
-    position:relative;
-  }
-  .jar{width:84px;margin:0 auto 1rem}
-  .product h3{font-size:1.35rem}
-  .product .size{color:var(--honey-dark);font-weight:600;letter-spacing:.12em;margin:.2rem 0 .6rem}
-  .product p{font-size:.97rem}
-  .tag{
-    position:absolute;top:-13px;left:50%;transform:translateX(-50%);
-    background:var(--leaf);color:#f6ecd4;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
-    padding:.28rem .9rem;border-radius:999px;font-weight:600;white-space:nowrap;
-  }
-  .note{text-align:center;margin-top:2rem;font-style:italic}
-
-  /* GIVE BACK */
-  .give{
-    background:var(--ink);color:var(--kraft-light);
-    position:relative;overflow:hidden;
-  }
-  .give .eyebrow{color:var(--honey)}
-  .give h2 em{color:var(--honey);font-style:normal}
-  .steps{display:grid;gap:1.4rem;margin-top:2.8rem;counter-reset:s}
-  @media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
-  .step{
-    border:1.5px solid rgba(200,144,30,.7);
-    border-radius:var(--radius);
-    padding:1.8rem 1.5rem;
-    position:relative;
-  }
-  .step::before{
-    counter-increment:s;content:counter(s);
-    font-family:'Kaushan Script',cursive;font-size:2.6rem;color:var(--honey);line-height:1;
-    display:block;margin-bottom:.4rem;
-  }
-  .step h3{font-size:1.2rem;margin-bottom:.4rem;color:#fff3d6}
-  .step p{font-size:.98rem;opacity:.92}
-  .qr{
-    width:64px;height:64px;margin-bottom:.9rem;color:var(--honey);
-  }
-  .gift-box{
-    margin-top:3rem;display:grid;gap:2rem;align-items:center;
-    background:var(--kraft);color:var(--ink);
-    border-radius:var(--radius);padding:2.2rem clamp(1.4rem,4vw,3rem);
-    border:2px solid var(--honey);
-  }
-  @media(min-width:800px){.gift-box{grid-template-columns:auto 1fr auto}}
-  .gift-box svg.gift{width:90px;color:var(--honey-dark);margin-inline:auto}
-  .gift-box h3{font-size:1.5rem;margin-bottom:.4rem}
-
-  /* CONTACT */
-  .contact{text-align:center}
-  .phone{
-    display:inline-flex;align-items:center;gap:.8rem;
-    font-family:'Lora',serif;font-weight:700;
-    font-size:clamp(2rem,7vw,3.6rem);
-    text-decoration:none;margin:1.2rem 0 1.6rem;
-    border-bottom:3px solid var(--honey);
-  }
-  .phone svg{width:.75em;height:.75em;color:var(--honey-dark)}
-  .phone:hover{color:var(--honey-dark)}
-
-  footer{
-    background:var(--ink);color:var(--kraft-light);
-    text-align:center;padding:2.6rem 0 2rem;
-  }
-  footer .brand{justify-content:center;color:var(--kraft-light);font-size:2rem}
-  footer p{font-size:.88rem;opacity:.85;margin-top:.4rem}
-  footer .leaf{width:26px;margin:.8rem auto 0;color:var(--honey)}
-
-  /* COLOUR LAYER */
-  :root{--amber:#f1b93a;--sun:#f6d27a;--leaf-soft:#dfe3b8;--ember:#c4561a;--peach:#f2c29a;--lemon:#f4e06a}
-  .hero{background:linear-gradient(180deg,#f6cf72 0%,#ecbf63 50%,var(--kraft) 100%)}
-  .hero .card{background:rgba(255,246,220,.55)}
-  .about{background:linear-gradient(160deg,#f7e6bd,#f0d9b0)}
-  .pillar:nth-child(1){background:var(--leaf-soft);border-color:var(--leaf)}
-  .pillar:nth-child(1) svg{color:var(--leaf)}
-  .pillar:nth-child(2){background:var(--sun)}
-  .pillar:nth-child(3){background:var(--peach);border-color:var(--ember)}
-  .pillar:nth-child(3) svg{color:var(--ember)}
-  .products-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem}
-  .product{flex:1 1 260px;max-width:340px;min-width:0}
-  .product.p-liquid{background:var(--sun)}
-  .product.p-raw{background:#f0b95a}
-  .cause[href]{text-decoration:none;color:var(--ink)}
-  .cause[href]:hover{filter:brightness(1.06)}
-  .cause small{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
-  .product.p-lemon{background:var(--lemon)}
-  .product.p-brittle{background:#e8b66d}
-  .product.p-gift{background:var(--leaf-soft);border-color:var(--leaf)}
-  .product.p-gift svg.jar{color:var(--leaf)}
-  .product .size{color:#7a4c06}
-  .tag.new{background:var(--ember)}
-  .chips{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center;margin-top:.9rem}
-  .chip{background:var(--ink);color:var(--kraft-light);font-size:.82rem;font-weight:600;letter-spacing:.06em;padding:.3rem .8rem;border-radius:999px}
-  .product .photo{display:block;max-width:none;width:calc(100% + 3rem);margin:-2rem -1.5rem 1.3rem;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:calc(var(--radius) - 2px) calc(var(--radius) - 2px) 0 0}
-  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2.6rem}
-  .gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);border:2px solid var(--honey);display:block}
-  .give{background:linear-gradient(170deg,#4a2a12 0%,#2a1a10 55%,#3a2410 100%)}
-  .step:nth-child(1){background:rgba(241,185,58,.10)}
-  .step:nth-child(2){background:rgba(196,86,26,.16)}
-  .step:nth-child(3){background:rgba(94,109,63,.28)}
-  .causes{margin-top:3rem;text-align:center}
-  .causes h3{font-size:1.5rem;color:#fff3d6}
-  .cause-grid{display:grid;gap:1rem;margin-top:1.4rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-  .cause{background:linear-gradient(160deg,var(--amber),#e49a22);color:var(--ink);border-radius:var(--radius);padding:1.5rem 1.2rem;display:flex;flex-direction:column;align-items:center;gap:.6rem;min-width:0}
-  .cause:nth-child(2){background:linear-gradient(160deg,var(--peach),#e58f5c)}
-  .cause:nth-child(3){background:linear-gradient(160deg,#c9d29a,#9aa86a)}
-  .cause svg{width:30px;height:30px}
-  .cause strong{font-family:'Lora',serif;font-size:1.2rem;line-height:1.25}
-  .contact{background:linear-gradient(180deg,var(--kraft) 0%,#f0c25a 100%)}
-  .social{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
-  .social a{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;padding:.6rem 1.2rem;border-radius:999px;border:2px solid var(--ink);color:var(--ink)}
-  .social a:hover{background:rgba(42,26,16,.08)}
-  .social svg{width:22px;height:22px}
-  footer .social a{color:var(--kraft-light);border-color:rgba(240,217,176,.6);padding:.4rem .9rem;font-size:.9rem}
-  footer .social a:hover{background:rgba(240,217,176,.12)}
-  footer .social{margin:1rem 0 .4rem}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){
-    .reveal{opacity:1;transform:none;transition:none}
-    .bee{animation:none}
-    html{scroll-behavior:auto}
-  }
+  h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+  h2{font-size:clamp(2rem,4.6vw,3.3rem)}
+  h3{font-size:1.45rem}
+  p{max-width:60ch}
+  .wrap{width:min(1180px,100% - 2*var(--gutter));margin-inline:auto}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   :focus-visible{outline:3px solid var(--honey-dark);outline-offset:3px;border-radius:6px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;padding:.85rem 1.6rem;border-radius:999px;border:2px solid var(--ink);transition:background .2s,color .2s}
+  .btn:hover{background:#4a2c18}
+  .btn.line{background:transparent;color:var(--ink)}
+  .btn.line:hover{background:var(--ink);color:var(--paper)}
+  .btn svg{width:18px;height:18px}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(224,187,140,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(42,26,16,.25)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+  .nav .logo{display:flex;align-items:center;text-decoration:none}
+  .nav .logo img{height:42px;width:auto;mix-blend-mode:multiply}
+  .nav ul{list-style:none;display:none;gap:2rem;padding:0;font-weight:600;font-size:.97rem}
+  .nav ul a{text-decoration:none;padding-bottom:3px;border-bottom:2px solid transparent}
+  .nav ul a:hover{border-color:var(--honey)}
+  .nav .btn{padding:.5rem 1.1rem;font-size:.93rem}
+  @media(min-width:820px){.nav ul{display:flex}}
+
+  /* shapes borrowed from the labels */
+  .oval,.arch{position:relative;border:2px solid var(--honey);padding:7px;background:transparent}
+  .oval{border-radius:50%}
+  .arch{border-radius:999px 999px 20px 20px}
+  .oval img,.arch img,.oval .fill{width:100%;height:100%;object-fit:cover;border-radius:inherit;background:var(--kraft-deep)}
+  .oval img,.oval .fill{border-radius:50%}
+  .arch img{border-radius:999px 999px 14px 14px}
+
+  /* hero */
+  .hero{padding:clamp(2rem,5vw,4.5rem) 0 clamp(3rem,6vw,6rem)}
+  .hero .wrap{display:grid;gap:2.5rem;align-items:center}
+  @media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:3rem}}
+  .lockup{width:min(100%,590px);mix-blend-mode:multiply;margin-left:-.4rem}
+  .hero h1{font-size:clamp(1.7rem,3.3vw,2.35rem);margin-top:1.2rem;max-width:20ch}
+  .hero p.intro{margin-top:1rem;font-size:1.12rem}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .stage{position:relative;justify-self:center;width:min(100%,470px);padding-bottom:2rem}
+  .stage .oval{aspect-ratio:3/4.35;width:78%;margin-left:auto}
+  .stage .arch{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:4/5;transform:rotate(-4deg);background:var(--kraft);box-shadow:0 14px 30px rgba(42,26,16,.28)}
+  .stage .comb{position:absolute;right:-1.2rem;top:-1rem;width:23%;mix-blend-mode:multiply;transform:rotate(8deg);z-index:2}
+  .stage .stamp{position:absolute;left:3%;top:9%;width:122px;height:122px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;text-align:center;font-family:var(--serif);font-weight:600;font-size:.98rem;line-height:1.2;transform:rotate(-10deg);box-shadow:0 8px 18px rgba(42,26,16,.3);z-index:3}
+  .stage .stamp span{max-width:9ch}
+  @media(max-width:520px){.stage .stamp{width:98px;height:98px;font-size:.82rem}}
+
+  /* story */
+  .story{padding:clamp(3rem,6vw,5.5rem) 0;border-top:1px solid rgba(42,26,16,.22)}
+  .story .wrap{display:grid;gap:2.5rem}
+  @media(min-width:900px){.story .wrap{grid-template-columns:5fr 6fr;gap:4.5rem;align-items:center}}
+  .story .photo{aspect-ratio:4/5;max-width:440px}
+  .story .photo.arch{width:100%}
+  .story h2{max-width:14ch}
+  .story .copy p{margin-top:1.1rem}
+  .facts{list-style:none;padding:0;margin-top:2.2rem;border-top:1px solid rgba(42,26,16,.35)}
+  .facts li{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:.95rem 0;border-bottom:1px solid rgba(42,26,16,.35)}
+  .facts b{font-family:var(--serif);font-size:1.12rem}
+  @media(max-width:560px){.facts li{grid-template-columns:1fr;gap:.1rem}}
+
+  /* honey */
+  .range{padding:clamp(3rem,6vw,5.5rem) 0}
+  .head{display:grid;gap:1rem;margin-bottom:clamp(2rem,4vw,3.5rem)}
+  @media(min-width:900px){.head{grid-template-columns:1fr 1fr;align-items:end}}
+  .head p{font-size:1.1rem}
+  .honeys{display:grid;gap:2.8rem}
+  @media(min-width:760px){.honeys{grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}.honeys li:nth-child(2){margin-top:3.2rem}}
+  .honeys,.brittles{list-style:none;padding:0}
+  .honeys .oval{aspect-ratio:3/4.1;width:min(100%,330px);margin-inline:auto}
+  .honeys figure{text-align:center}
+  .honeys figcaption{margin-top:1.3rem}
+  .honeys .size{font-weight:700;color:var(--honey-dark);letter-spacing:.04em}
+  .honeys figcaption p{margin:.5rem auto 0;font-size:.98rem}
+  .fill.lemon{background:var(--lemon);display:grid;place-items:center;border-radius:50%}
+  .fill.lemon img{width:64%;height:auto;mix-blend-mode:multiply;background:none;border-radius:0;object-fit:contain}
+  .badge{position:absolute;right:-6px;top:10%;z-index:2;background:var(--honey);color:#fff8e6;font-family:var(--serif);font-weight:700;font-size:.95rem;width:70px;height:70px;border-radius:50%;display:grid;place-items:center;transform:rotate(12deg);box-shadow:0 6px 14px rgba(42,26,16,.25)}
+
+  .brittle{background:var(--kraft-deep);border-block:1px solid rgba(42,26,16,.25);padding:clamp(3rem,6vw,5.5rem) 0}
+  .brittles{display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem 1.2rem}
+  @media(min-width:900px){.brittles{grid-template-columns:repeat(4,1fr);gap:1.6rem}}
+  .brittles .arch{aspect-ratio:4/5.2;background:var(--kraft-deep)}
+  .brittles h3{margin-top:1.1rem;font-size:1.25rem}
+  .brittles p{font-size:.95rem;margin-top:.3rem}
+  .brittle .foot{margin-top:2.4rem;font-weight:600}
+
+  /* gifts */
+  .gift{position:relative;min-height:min(78vh,560px);display:flex;align-items:center;color:#fff6e2;isolation:isolate}
+  .gift>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%;z-index:-2}
+  .gift::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(30,16,6,.88) 0%,rgba(30,16,6,.62) 45%,rgba(30,16,6,.05) 80%)}
+  @media(max-width:760px){.gift::before{background:linear-gradient(180deg,rgba(30,16,6,.2) 0%,rgba(30,16,6,.85) 70%)}.gift{align-items:flex-end;min-height:640px}.gift .wrap{padding-bottom:2.5rem}}
+  .gift h2{max-width:11ch}
+  .gift p{margin-top:1.1rem;max-width:44ch}
+  .gift .btn{margin-top:1.6rem;background:#fff6e2;color:var(--ink);border-color:#fff6e2}
+  .gift .btn:hover{background:var(--honey);border-color:var(--honey)}
+
+  /* giving back */
+  .give{background:var(--night);color:#f6e7c8;padding:clamp(3.5rem,7vw,6.5rem) 0}
+  .give .top{display:grid;gap:3rem}
+  @media(min-width:900px){.give .top{grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem}}
+  .give h2{color:#fff2d3}
+  .give .lead{margin-top:1.1rem;font-size:1.12rem;color:#ecd9b4}
+  .steps{list-style:none;padding:0;margin-top:2rem;border-top:1px solid rgba(246,231,200,.25)}
+  .steps li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(246,231,200,.25)}
+  .steps b{font-family:var(--serif);font-size:1.15rem;color:#fff2d3}
+  @media(max-width:560px){.steps li{grid-template-columns:1fr;gap:.15rem}}
+  .sticker{justify-self:center;width:min(100%,300px);aspect-ratio:1;background:var(--kraft);border-radius:14px;padding:12px;transform:rotate(4deg);box-shadow:0 22px 40px rgba(0,0,0,.45);color:var(--ink)}
+  .sticker .in{height:100%;border:2px solid var(--honey);border-radius:10px;display:grid;grid-template-rows:1fr auto;justify-items:center;padding:.9rem .9rem .7rem;gap:.55rem}
+  .sticker .code{background:var(--paper);padding:.8rem;border-radius:10px;align-self:center;width:72%;aspect-ratio:1}
+  .sticker .code img{width:100%;height:100%}
+  .sticker small{font-family:var(--serif);font-weight:700;font-size:.8rem;text-align:center;line-height:1.25}
+  .sticker small span{display:block;font-family:var(--sans);font-weight:600;font-size:.68rem;margin-top:.1rem}
+
+  .causes{margin-top:clamp(3rem,6vw,5rem)}
+  .causes h3{font-size:clamp(1.5rem,3vw,2rem);color:#fff2d3}
+  .causes ul{list-style:none;padding:0;margin-top:1.3rem;border-top:1px solid rgba(246,231,200,.3)}
+  .causes li{border-bottom:1px solid rgba(246,231,200,.3)}
+  .causes a,.causes .soon{display:grid;gap:.1rem 2rem;padding:1.15rem .2rem;text-decoration:none;align-items:baseline}
+  @media(min-width:700px){.causes a,.causes .soon{grid-template-columns:1fr 1fr auto}}
+  .causes strong{font-family:var(--serif);font-size:1.4rem;color:#fff2d3}
+  .causes span{color:#d9c39b;font-size:.98rem}
+  .causes em{font-style:normal;font-weight:700;color:var(--honey);border-bottom:2px solid var(--honey);justify-self:start}
+  .causes a:hover strong{color:var(--honey)}
+  .causes .soon strong{color:#bfa77c;font-style:italic;font-weight:500}
+
+  /* contact */
+  .contact{padding:clamp(3.5rem,7vw,6rem) 0}
+  .contact .wrap{display:grid;gap:2.5rem;align-items:center}
+  @media(min-width:900px){.contact .wrap{grid-template-columns:1.2fr .8fr;gap:4rem}}
+  .phone{display:inline-block;font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,7.5vw,4.8rem);line-height:1.05;text-decoration:none;margin-top:1.2rem;letter-spacing:-.02em}
+  .phone:hover{color:var(--honey-dark)}
+  .contact .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .contact .oval{aspect-ratio:4/3.2;width:min(100%,460px);justify-self:center}
+
+  footer{background:var(--ink);color:#e9d6b0;padding:2rem 0 2.4rem;font-size:.95rem}
+  footer .wrap{display:grid;gap:.6rem;justify-items:start}
+  footer .mark{font-family:var(--serif);font-weight:700;font-size:1.4rem;color:#fff2d3}
+  footer p{max-width:none}
 </style>
 </head>
 <body>
 
-<!-- Reusable icons -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2 0 3.5 1.1 4.4 2.6.4.6.6.9 1 .9s.6-.3 1-.9c.9-1.5 2.4-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.500 16.400 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .7-.2 1z"/></symbol>
-    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 .9-2.300c.2-.3.5-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600c-.2.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.6.300.1.300.1.900-.1 1.400z"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34V19"/><path d="M20 22c-8 1-13-4-13-11 8 0 13 4 13 11z"/><path d="M20 19c6-.5 11-4 11-10-6 0-11 3-11 10z"/></g></symbol>
-    <symbol id="i-fb" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M13.200 21v-7h2.300l.4-2.800h-2.700V9.600c0-.8.300-1.300 1.400-1.300h1.400V5.800c-.3 0-1.100-.1-2-.1-2.100 0-3.500 1.300-3.500 3.600v2H8v2.800h2.500V21z"/></symbol>
-    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2.500" y="2.500" width="19" height="19" rx="5.500" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.300" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.300" cy="6.700" r="1.200" fill="currentColor"/></symbol>
-    <symbol id="i-hex" viewBox="0 0 100 87"><polygon points="25,2 75,2 98,43 75,85 25,85 2,43" fill="currentColor" stroke="#a4700f" stroke-width="3"/></symbol>
-  </defs>
-</svg>
-
 <header class="nav">
   <div class="wrap">
-    <a href="#top" class="brand" aria-label="Bee Grateful home">
-      <svg><use href="#i-heart"/></svg> Bee Grateful
-    </a>
+    <a class="logo" href="#top" aria-label="Bee Grateful, back to top"><img src="assets/lockup.jpg" alt="" style="display:none"><span style="font-family:var(--serif);font-weight:700;font-size:1.35rem">Bee Grateful</span></a>
     <ul>
       <li><a href="#story">Our story</a></li>
-      <li><a href="#honey">The honey</a></li>
+      <li><a href="#honey">The range</a></li>
       <li><a href="#give-back">Giving back</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="btn sm" href="tel:+27824554433"><svg><use href="#i-phone"/></svg>Call to order</a>
+    <a class="btn" href="tel:+27824554433">Call 082 455 4433</a>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
-  <div class="hero">
-    <svg class="hexes r" viewBox="0 0 300 260" aria-hidden="true">
-      <use href="#i-hex" x="150" y="10" width="100" height="87"/>
-      <use href="#i-hex" x="100" y="90" width="100" height="87"/>
-      <use href="#i-hex" x="200" y="90" width="100" height="87"/>
-      <use href="#i-hex" x="150" y="170" width="100" height="87"/>
-    </svg>
-    <svg class="hexes l" viewBox="0 0 200 180" aria-hidden="true">
-      <use href="#i-hex" x="50" y="10" width="100" height="87"/>
-      <use href="#i-hex" x="0" y="90" width="100" height="87"/>
-      <use href="#i-hex" x="100" y="90" width="100" height="87"/>
-    </svg>
-
+  <section class="hero">
     <div class="wrap">
-      <div class="card">
-        <!-- Simple original bee illustration -->
-        <svg class="bee" viewBox="0 0 160 120" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M80 50 C60 20 20 20 14 40 C10 58 46 66 80 58" fill="rgba(255,255,255,.35)"/>
-            <path d="M80 50 C100 20 140 20 146 40 C150 58 114 66 80 58" fill="rgba(255,255,255,.35)"/>
-            <path d="M56 36 L70 52 M44 34 L66 55 M104 36 L90 52 M116 34 L94 55"/>
-            <path d="M74 32 L64 14 M86 32 L96 14"/>
-          </g>
-          <ellipse cx="80" cy="38" rx="14" ry="12" fill="currentColor"/>
-          <ellipse cx="80" cy="76" rx="20" ry="30" fill="#e0a92c" stroke="currentColor" stroke-width="2"/>
-          <path d="M62 68 Q80 76 98 68 M60 80 Q80 88 100 80 M64 92 Q80 100 96 92" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <path d="M80 104 L80 112" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-
-        <h1 class="wordmark" aria-label="Bee Grateful">Bee Grateful<svg><use href="#i-heart"/></svg></h1>
-        <p class="tagline">A little sweetness, a lot of gratitude.</p>
-        <div class="rule"></div>
-        <p class="kind">PURE HONEY<small>100% NATURAL · PRODUCT OF SOUTH AFRICA</small></p>
-        <div class="hero-actions">
-          <a class="btn" href="tel:+27824554433"><svg><use href="#i-phone"/></svg>082 455 4433</a>
-          <a class="btn ghost" href="#give-back">How every jar gives back</a>
+      <div>
+        <img class="lockup" src="assets/lockup.jpg" alt="Bee Grateful. A little sweetness, a lot of gratitude." width="900" height="647">
+        <h1>Small-batch South African honey that gives back.</h1>
+        <p class="intro">Pure, raw and lemon organic honey, honey brittle in four flavours, and gift boxes. Every jar supports a cause.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+27824554433">Order by phone</a>
+          <a class="btn line" href="#honey">See the range</a>
         </div>
       </div>
-    </div>
-  </div>
 
-  <!-- STORY -->
-  <section class="about" id="story">
-    <div class="wrap about-grid">
-      <div class="reveal">
-        <div class="eyebrow">Our story</div>
+      <div class="stage">
+        <div class="oval"><img src="images/pure-honey.jpg" alt="Bee Grateful Pure Honey in a squeeze bottle, resting on a rock in the garden" width="1200" height="1600" style="object-position:50% 62%"></div>
+        <div class="arch"><img src="images/brittle-jar.jpg" alt="A jar of Bee Grateful honey brittle with its kraft label" width="1160" height="1600" style="object-position:50% 70%"></div>
+        <div class="stamp"><span>100% natural</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="photo arch"><img src="images/pure-honey-toast.jpg" alt="Pure Honey running over buttered toast" width="694" height="940" loading="lazy" style="object-position:60% 55%"></div>
+      <div class="copy">
         <h2>Honey with a bit of heart in every jar.</h2>
-        <p style="margin-top:1.2rem">Bee Grateful is a young, family-run honey business built on a simple idea: good honey should do good things. Our honey comes from a small local farm in the KZN Midlands, where the bees forage on wildflowers and aloes, and is jarred by hand.</p>
-        <p>We are just getting started, which means every batch gets a personal touch. No fuss, no big-brand gloss. Just honest, natural South African honey and a promise to give something back with every purchase.</p>
-      </div>
-      <div class="pillars reveal">
-        <div class="pillar">
-          <svg><use href="#i-leaf"/></svg>
-          <div><h3>Pure &amp; natural</h3><p>100% honey. Nothing added, nothing taken away.</p></div>
-        </div>
-        <div class="pillar">
-          <svg><use href="#i-hex"/></svg>
-          <div><h3>Small &amp; local</h3><p>Small-batch honey from the KZN Midlands.</p></div>
-        </div>
-        <div class="pillar">
-          <svg><use href="#i-heart"/></svg>
-          <div><h3>Made to give back</h3><p>Every jar and every gift box supports a cause.</p></div>
-        </div>
+        <p>Bee Grateful is a young, family-run honey business built on a simple idea: good honey should do good things. Our honey comes from a small local farm in the KZN Midlands, where the bees forage on wildflowers and aloes, and it is jarred by hand.</p>
+        <p>We are just getting started, so every batch gets a personal touch. No fuss, no big-brand gloss. Just honest, natural South African honey, and a promise to give something back with every purchase.</p>
+        <ul class="facts">
+          <li><b>Pure and natural</b><span>100% honey. Nothing added, nothing taken away.</span></li>
+          <li><b>Small and local</b><span>Small-batch honey from the KZN Midlands.</span></li>
+          <li><b>Made to give back</b><span>Every jar and every gift box supports a cause.</span></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCTS -->
-  <section id="honey">
-    <div class="wrap center">
-      <div class="eyebrow center">The honey</div>
-      <h2 class="reveal">Simple, golden, good.</h2>
-      <p class="lead reveal" style="margin-top:1rem">Pure, raw and lemon organic honey, four flavours of honey brittle, and gift boxes for the people you'd like to thank.</p>
-
-      <div class="products-grid">
-        <article class="product p-liquid reveal">
-          <img class="photo" src="images/pure-honey.jpg" alt="Bee Grateful Pure Honey in a 500g squeeze bottle" style="object-position:50% 62%" loading="lazy" width="900" height="675">
-          <h3>Pure Honey</h3>
-          <div class="size">500g</div>
-          <p>100% natural, smooth and golden. Lovely on toast, in tea, or straight off the spoon.</p>
-        </article>
-        <article class="product p-raw reveal">
-          <img class="photo" src="images/raw-honey.jpg" alt="Bee Grateful Raw Honey in a 500g jar" style="object-position:50% 78%" loading="lazy" width="900" height="675">
-          <h3>Raw Honey</h3>
-          <div class="size">500g</div>
-          <p>Honey the way the hive made it: unprocessed, full of character, and simply delicious.</p>
-        </article>
-        <article class="product p-lemon reveal">
-          <span class="tag new">New</span>
-          <svg class="jar" viewBox="0 0 90 120" aria-hidden="true">
-            <rect x="18" y="4" width="54" height="16" rx="4" fill="#2a1a10"/>
-            <path d="M14 24 H76 V100 Q76 114 62 114 H28 Q14 114 14 100Z" fill="#e8c92e" stroke="#2a1a10" stroke-width="3"/>
-            <rect x="24" y="48" width="42" height="40" rx="8" fill="#fff6dc" stroke="#2a1a10" stroke-width="2"/>
-            <path d="M45 76 c-8-6-8-14 0-12 8-2 8 6 0 12z" fill="#c8901e"/>
-            <path d="M22 30 V60" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
-          </svg>
-          <h3>Lemon Organic Honey</h3>
-          <div class="size">500g</div>
-          <p>Organic honey with a lemon lift. Stir it into a hot cup of tea or spoon it over yoghurt.</p>
-        </article>
-        <article class="product p-brittle reveal">
-          <img class="photo" src="images/peanut-brittle.jpg" alt="Bee Grateful peanut brittle jar with peanuts and a honey dipper" style="object-position:60% 50%" loading="lazy" width="900" height="675">
-          <h3>Peanut Brittle</h3>
-          <div class="size">Honey brittle</div>
-          <p>Crunchy, golden and made with honey, packed with peanuts.</p>
-        </article>
-        <article class="product p-brittle reveal">
-          <img class="photo" src="images/cashew-brittle.jpg" alt="Bee Grateful cashew brittle jar beside cashew nuts" style="object-position:50% 50%" loading="lazy" width="900" height="675">
-          <h3>Cashew Brittle</h3>
-          <div class="size">Honey brittle</div>
-          <p>Crunchy, golden and made with honey, with whole cashews.</p>
-        </article>
-        <article class="product p-brittle reveal">
-          <img class="photo" src="images/macadamia-brittle.jpg" alt="Bee Grateful macadamia brittle jar with macadamia nuts and honey" style="object-position:50% 50%" loading="lazy" width="900" height="675">
-          <h3>Macadamia Brittle</h3>
-          <div class="size">Honey brittle</div>
-          <p>Crunchy, golden and made with honey, with buttery macadamias.</p>
-        </article>
-        <article class="product p-brittle reveal">
-          <img class="photo" src="images/seed-brittle.jpg" alt="Bee Grateful seed brittle jar with pumpkin, sunflower and sesame seeds" style="object-position:50% 40%" loading="lazy" width="900" height="675">
-          <h3>Seed Brittle</h3>
-          <div class="size">Honey brittle</div>
-          <p>Crunchy, golden and made with honey, with a mix of seeds.</p>
-        </article>
-        <article class="product p-gift reveal">
-          <span class="tag">Gift &amp; give</span>
-          <img class="photo" src="images/gift-wrapped.jpg" alt="A Bee Grateful brittle jar gift wrapped with a green ribbon" style="object-position:50% 70%" loading="lazy" width="900" height="675">
-          <h3>Gift Boxes</h3>
-          <div class="size">A gift that gives twice</div>
-          <p>Beautiful honey gift boxes. Each one you buy supports a cause, so your gift does some good too.</p>
-        </article>
+  <section class="range" id="honey">
+    <div class="wrap">
+      <div class="head">
+        <h2>Three honeys, all 500g.</h2>
+        <p>Smooth and golden, thick and creamy, or lifted with lemon. Spread it, stir it, or eat it off the spoon.</p>
       </div>
-
-      <div class="gallery reveal" aria-label="Photos of Bee Grateful products">
-        <img src="images/pure-and-raw.jpg" alt="Bee Grateful Pure Honey and Raw Honey side by side" loading="lazy">
-        <img src="images/christmas-trio.jpg" alt="Bee Grateful honey and brittle gift wrapped for Christmas" loading="lazy">
-        <img src="images/pure-honey-toast.jpg" alt="Pure Honey poured over buttered toast" loading="lazy">
-        <img src="images/christmas-trio-2.jpg" alt="Christmas gifts of honey and brittle with a green ribbon" loading="lazy">
-        <img src="images/peanut-brittle-tall.jpg" alt="Peanut brittle with peanuts and a honey dipper" loading="lazy">
-        <img src="images/brittle-jar.jpg" alt="A jar of Bee Grateful brittle" loading="lazy">
-      </div>
-
-      <p class="note reveal">Want a jar, some brittle, or a gift box? Just give us a call.</p>
+      <ul class="honeys">
+        <li><figure>
+          <div class="oval"><img src="images/pure-honey.jpg" alt="Pure Honey, 500g squeeze bottle" width="1200" height="1600" loading="lazy" style="object-position:50% 60%"></div>
+          <figcaption><h3>Pure Honey</h3><div class="size">500g</div><p>100% natural, smooth and golden. Lovely on toast, in tea, or straight off the spoon.</p></figcaption>
+        </figure></li>
+        <li><figure>
+          <div class="oval"><img src="images/raw-honey.jpg" alt="Raw Honey, 500g jar" width="1200" height="1600" loading="lazy" style="object-position:50% 70%"></div>
+          <figcaption><h3>Raw Honey</h3><div class="size">500g</div><p>Honey the way the hive made it: unprocessed, creamy and full of character.</p></figcaption>
+        </figure></li>
+        <li><figure>
+          <div class="oval"><div class="fill lemon"><img src="assets/bee.jpg" alt="" width="400" height="272" loading="lazy"></div><span class="badge">New</span></div>
+          <figcaption><h3>Lemon Organic Honey</h3><div class="size">500g</div><p>Organic honey with a lemon lift. Stir it into hot tea or spoon it over yoghurt.</p></figcaption>
+        </figure></li>
+      </ul>
     </div>
   </section>
 
-  <!-- GIVING BACK -->
+  <section class="brittle">
+    <div class="wrap">
+      <div class="head">
+        <h2>Honey brittle, four ways.</h2>
+        <p>Crunchy, golden and made with honey. Pick a nut, or go for the seeds.</p>
+      </div>
+      <ul class="brittles">
+        <li><div class="arch"><img src="images/peanut-brittle-tall.jpg" alt="Peanut brittle in a jar, with peanuts and a honey dipper" width="699" height="940" loading="lazy" style="object-position:55% 60%"></div><h3>Peanut Brittle</h3><p>Roasted peanuts set in golden honey.</p></li>
+        <li><div class="arch"><img src="images/cashew-brittle.jpg" alt="Cashew brittle jar beside a board of cashews" width="1488" height="1037" loading="lazy" style="object-position:28% 50%"></div><h3>Cashew Brittle</h3><p>Whole cashews and a honey snap.</p></li>
+        <li><div class="arch"><img src="images/macadamia-brittle.jpg" alt="Macadamia brittle jar with a bowl of macadamias and honey" width="1488" height="1024" loading="lazy" style="object-position:78% 50%"></div><h3>Macadamia Brittle</h3><p>Buttery macadamias, crisp and sweet.</p></li>
+        <li><div class="arch"><img src="images/seed-brittle.jpg" alt="Seed brittle jar next to pumpkin, sunflower and sesame seeds" width="1488" height="1018" loading="lazy" style="object-position:80% 40%"></div><h3>Seed Brittle</h3><p>A mix of seeds with a honey crunch.</p></li>
+      </ul>
+      <p class="foot">Want a jar, some brittle, or a gift box? Just give us a call on 082 455 4433.</p>
+    </div>
+  </section>
+
+  <section class="gift" aria-labelledby="gift-h">
+    <img src="images/christmas-trio.jpg" alt="Bee Grateful honey and brittle wrapped in star cellophane with green ribbons, among Christmas lights" width="1488" height="1027" loading="lazy">
+    <div class="wrap">
+      <h2 id="gift-h">Gifts that give twice.</h2>
+      <p>Honey and brittle wrapped and ribboned, ready to hand over. Each gift supports a cause, so it does some good for the person you give it to and for someone else too.</p>
+      <a class="btn" href="tel:+27824554433">Order a gift box</a>
+    </div>
+  </section>
+
   <section class="give" id="give-back">
     <div class="wrap">
-      <div class="center">
-        <div class="eyebrow center">Giving back</div>
-        <h2 class="reveal">Every jar gives <em>back.</em></h2>
-        <p class="lead reveal" style="margin-top:1rem">Bee Grateful was started with gratitude at the centre, and that shows up in how we sell honey. Here's how it works.</p>
-      </div>
-
-      <div class="steps">
-        <div class="step reveal">
-          <svg class="qr" viewBox="0 0 64 64" aria-hidden="true">
-            <g fill="none" stroke="currentColor" stroke-width="3">
-              <rect x="4" y="4" width="22" height="22" rx="2"/><rect x="38" y="4" width="22" height="22" rx="2"/><rect x="4" y="38" width="22" height="22" rx="2"/>
-            </g>
-            <g fill="currentColor"><rect x="11" y="11" width="8" height="8"/><rect x="45" y="11" width="8" height="8"/><rect x="11" y="45" width="8" height="8"/><rect x="38" y="38" width="8" height="8"/><rect x="52" y="38" width="8" height="8"/><rect x="45" y="48" width="8" height="12"/><rect x="34" y="52" width="6" height="8"/></g>
-          </svg>
-          <h3>Flip the jar</h3>
-          <p>On the back of every jar is a QR code. Scan it with your phone's camera.</p>
-        </div>
-        <div class="step reveal">
-          <svg class="qr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
-          <h3>Meet a cause</h3>
-          <p>The code takes you to a cause you can support, so you can see where the goodwill goes and get involved if you'd like to.</p>
-        </div>
-        <div class="step reveal">
-          <svg class="qr" viewBox="0 0 100 100" aria-hidden="true">
-            <g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round">
-              <rect x="10" y="40" width="80" height="50" rx="5"/><rect x="6" y="28" width="88" height="16" rx="4"/><path d="M50 28 V90"/>
-            </g>
-          </svg>
-          <h3>Gift a box</h3>
-          <p>Our gift boxes support a cause too. Buy one, and you're giving twice: to someone you care about, and to someone who needs it.</p>
-        </div>
-      </div>
-
-      <div class="causes reveal">
-        <h3>Causes we support</h3>
-        <div class="cause-grid">
-          <a class="cause" href="https://www.facebook.com/brendasangelsza/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-heart"/></svg><strong>Brenda&rsquo;s Angels</strong><small>Visit their Facebook page</small></a>
-          <a class="cause" href="https://www.eldersvoicekzn.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-heart"/></svg><strong>Elders Voice</strong><small>Visit their website</small></a>
-          <a class="cause" href="https://www.facebook.com/thebbbteam/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-heart"/></svg><strong>The Blue Bundu Brigade</strong><small>Animal rescue &amp; rehoming &middot; Facebook</small></a>
-          <!-- TODO: 4th charity placeholder. Replace name and link, or delete this block. -->
-          <div class="cause"><svg aria-hidden="true"><use href="#i-heart"/></svg><strong>Next cause</strong><small>Announcing soon</small></div>
-        </div>
-      </div>
-
-      <div class="gift-box reveal">
-        <svg class="gift" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+      <div class="top">
         <div>
-          <h3>Sweet things, shared.</h3>
-          <p>Honey has always been about community, and we love that. Pick up a jar, scan the code, and be part of something small that does something good.</p>
-          <!--
-            EDITING TIP: when you're ready to name your causes, add a short paragraph here, e.g.
-            <p><strong>Our current cause:</strong> Name of cause, with one sentence about what they do.</p>
-          -->
+          <h2>Every jar gives back.</h2>
+          <p class="lead">Bee Grateful was started with gratitude at the centre, and that shows in how we sell honey. Here is how it works.</p>
+          <ol class="steps">
+            <li><b>Flip the jar</b><span>On the back of every jar is a QR code. Scan it with your phone's camera.</span></li>
+            <li><b>Meet a cause</b><span>The code takes you to a cause you can support, so you can see where the goodwill goes.</span></li>
+            <li><b>Gift a box</b><span>Our gift boxes support a cause too. You give to someone you care about, and to someone who needs it.</span></li>
+          </ol>
         </div>
-        <a class="btn" href="tel:+27824554433"><svg><use href="#i-phone"/></svg>Order a gift box</a>
+        <div class="sticker" role="img" aria-label="Example of the QR sticker on the back of each jar">
+          <div class="in">
+            <div class="code"><img src="assets/qr.svg" alt="" width="25" height="25"></div>
+            <small>Scan to meet our cause<span>www.gratefulbee.co.za</span></small>
+          </div>
+        </div>
+      </div>
+
+      <div class="causes">
+        <h3>Causes we support</h3>
+        <ul>
+          <li><a href="https://www.facebook.com/brendasangelsza/" target="_blank" rel="noopener"><strong>Brenda&rsquo;s Angels</strong><span>Visit their Facebook page</span><em>Visit</em></a></li>
+          <li><a href="https://www.eldersvoicekzn.com/" target="_blank" rel="noopener"><strong>Elders Voice</strong><span>Visit their website</span><em>Visit</em></a></li>
+          <li><a href="https://www.facebook.com/thebbbteam/" target="_blank" rel="noopener"><strong>The Blue Bundu Brigade</strong><span>Animal rescue and rehoming, on Facebook</span><em>Visit</em></a></li>
+          <!-- CHANGEABLE CAUSE: swap the name (and turn this into a link like the ones above) whenever you rotate to a new cause. -->
+          <li><div class="soon"><strong>Next cause</strong><span>Announcing soon</span></div></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="wrap">
-      <div class="eyebrow center">Get in touch</div>
-      <h2 class="reveal">No online shop. Just a friendly call.</h2>
-      <p class="lead reveal" style="margin-top:1rem">To buy honey or a gift box, or just to say hello, phone or message us.</p>
-      <a class="phone reveal" href="tel:+27824554433"><svg><use href="#i-phone"/></svg>082 455 4433</a>
-      <div class="hero-actions">
-        <a class="btn" href="tel:+27824554433"><svg><use href="#i-phone"/></svg>Call now</a>
-        <a class="btn ghost" href="https://wa.me/27824554433" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp us</a>
+      <div>
+        <h2>No online shop. Just a friendly call.</h2>
+        <p style="margin-top:1rem;font-size:1.1rem">To buy honey, brittle or a gift box, or just to say hello, phone or message us.</p>
+        <a class="phone" href="tel:+27824554433">082 455 4433</a>
+        <div class="actions">
+          <a class="btn" href="tel:+27824554433">Call now</a>
+          <a class="btn line" href="https://wa.me/27824554433" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <!-- Add Facebook and Instagram links here once the pages are ready. -->
       </div>
-<div class="social" aria-label="Bee Grateful on social media">
-        <!-- TODO: replace the # with the real Facebook and Instagram page links -->
-        <a href="#" aria-label="Bee Grateful on Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
-        <a href="#" aria-label="Bee Grateful on Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
-      </div>
+      <div class="oval"><img src="images/pure-and-raw.jpg" alt="Bee Grateful Pure Honey and Raw Honey in the golden evening light" width="1488" height="1039" loading="lazy" style="object-position:40% 50%"></div>
     </div>
   </section>
 
@@ -547,26 +335,12 @@
 
 <footer>
   <div class="wrap">
-    <a href="#top" class="brand"><svg width="26" height="26" style="color:var(--honey)"><use href="#i-heart"/></svg> Bee Grateful</a>
+    <span class="mark">Bee Grateful</span>
     <p>A little sweetness, a lot of gratitude.</p>
-    <svg class="leaf" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-leaf"/></svg>
-    <div class="social"><a href="#" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a><a href="#" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a></div>
-    <p>Product of South Africa · gratefulbee.co.za · 082 455 4433</p>
-    <p>© <span id="yr">2026</span> Bee Grateful</p>
+    <p>Product of South Africa &middot; gratefulbee.co.za &middot; 082 455 4433</p>
+    <p>&copy; <span id="yr">2026</span> Bee Grateful</p>
   </div>
 </footer>
-
-<script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  const els = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    els.forEach(el => io.observe(el));
-  } else {
-    els.forEach(el => el.classList.add('in'));
-  }
-</script>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
